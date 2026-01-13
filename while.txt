@@ -1,0 +1,47 @@
+🟢 While Loop Questions:
+
+Print numbers from 1 to 10
+
+Print even numbers between 1 and 20
+
+Sum of first 10 natural numbers
+
+Factorial of a number
+
+Reverse a number
+
+Count digits in a number
+
+Fibonacci series up to n terms
+
+Check if a number is a palindrome
+
+Print multiplication table of a number
+
+Guess the number game
+
+Print all multiples of 3 between 1 and 50
+
+Sum of all even numbers between 1 and 100
+
+Print numbers from 50 down to 1
+
+Find the largest digit in a number
+
+Count how many times a digit appears in a number
+
+Print digits of a number in reverse order
+
+Ask user to enter a positive number until they do
+
+Sum of digits of a number
+
+Print a number triangle:
+
+1  
+12  
+123  
+1234
+
+
+Fibonacci series until last number < 1000

@@ -1,0 +1,6 @@
+CLASS:
+Attribute--variable
+Behaviour:--Methods
+
+NAME,PRIZE,QUAITY : ATTRIBUTES,
+
